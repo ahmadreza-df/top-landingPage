@@ -73,7 +73,7 @@ body {
     background-color: #3882f6;
     color: white;
     font-size: 20px;
-    font-weight: 600;
+    font-weight: 700;
     padding: 10px 32px;
     border: none;
     border-radius: 8px;
@@ -87,4 +87,125 @@ body {
 }
 .signup-button:active {
     transform: scale(0.96);
+}
+.middle {
+    display: flex;
+    background-color: #545454;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 100px;
+    padding-bottom: 50px;
+}.info-logos {
+    display: flex;
+    color: #cfcfcf;
+    font-size: 1.5rem;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 50px;
+    gap: 25px;
+}
+.info-des {
+    display: flex;
+    font-size: 2.5rem;
+}
+.info-pics {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    margin: 0;
+}
+.picsss {
+    margin-top: 25px;
+    width: 200px;
+    height: 200px;
+    border: 2px solid #2563eb;
+    border-radius: 32px;
+    margin: 0;
+    margin-top: 30px;
+    margin-bottom: 0;
+}
+.pic-info {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 100px;
+    margin-top: 0;
+    margin: 0;
+}
+.quote {
+    display: flex;
+    flex-direction: column;
+    background-color: #747474;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin-top: 80px;
+    color: #252525;
+    width: 100%;
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+.quote-text {
+    font-size: 3rem;
+    max-width: 1100px;
+    font-style: italic;
+    font-weight: 300;
+}
+.quote-said {
+    font-size: 1.7rem;
+    padding-left: 600px;
+    font-weight: 700;
+}
+.signup-border {
+    display: flex;
+    flex-direction: row;
+    background-color: rgba(59, 130, 246, .5);
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 50px;
+    width: 1200px;
+    border: 3px solid rgba(59, 130, 246, .8);
+    border-radius: 35px;
+}
+.border-texts {
+    padding-left: 80px;
+    margin-top: 12px;
+    font-size: 1.8rem;
+    color: #cfcfcf;
+    font-weight: 500;
+    font-style: italic;
+}
+.signup-last {
+    background-color: #3882f6;
+    color: white;
+    font-size: 20px;
+    font-weight: 700;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    padding: 10px 48px;
+    margin-left: 900px;
+    margin-bottom: 12px;
+}
+.signup-last:hover {
+    background-color: #2563eb;
+}
+.signup-last:active {
+    transform: scale(0.96);
+}
+.copyright {
+    align-items: center;
+    flex-direction: column;
+    justify-content: space-between;
+    margin-top: 40px;
+    text-align: center;
+    margin-bottom: 30px;
+    color: #cfcfcf;
+    font-size: 1rem;
 }
