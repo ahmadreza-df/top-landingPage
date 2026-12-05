@@ -13,10 +13,6 @@ The main goal is to practice webpage structure, styling, layout techniques, and 
  * CSS3
  * Flexbox
 
-## Live Demo
-
-Coming Soon
-
 ## What I Learned
 
  * Structuring webpages with semantic HTML.
